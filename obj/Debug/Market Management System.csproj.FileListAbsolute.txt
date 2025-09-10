@@ -1,0 +1,21 @@
+D:\WinFormProj\Market Management System\bin\Debug\Market Management System.exe.config
+D:\WinFormProj\Market Management System\bin\Debug\Market Management System.exe
+D:\WinFormProj\Market Management System\bin\Debug\Market Management System.pdb
+D:\WinFormProj\Market Management System\obj\Debug\Market Management System.csproj.AssemblyReference.cache
+D:\WinFormProj\Market Management System\obj\Debug\Market_Management_System.clsAuthentication.FormStart.resources
+D:\WinFormProj\Market Management System\obj\Debug\Market_Management_System.Properties.Resources.resources
+D:\WinFormProj\Market Management System\obj\Debug\Market Management System.csproj.GenerateResource.cache
+D:\WinFormProj\Market Management System\obj\Debug\Market Management System.csproj.CoreCompileInputs.cache
+D:\WinFormProj\Market Management System\obj\Debug\Market Management System.exe
+D:\WinFormProj\Market Management System\obj\Debug\Market Management System.pdb
+D:\WinFormProj\Market Management System\obj\Debug\Market Management System.exe.config
+D:\WinFormProj\Market Management System\obj\Debug\Market_Management_System.clsAuthentication.FormLoginScreen.resources
+D:\WinFormProj\Market Management System\obj\Debug\MarketManagementSystem.FormAddNewEmployee.resources
+D:\WinFormProj\Market Management System\obj\Debug\Market_Management_System.MainMenue.FormMainMenue.resources
+D:\WinFormProj\Market Management System\obj\Debug\Market_Management_System.clsInvoice_UI.UCInvoiceUI.resources
+D:\WinFormProj\Market Management System\obj\Debug\Market_Management_System.clsInvoice_UI.UCAddNewProduct.resources
+D:\WinFormProj\Market Management System\obj\Debug\Market_Management_System.clsInvoice_UI.FormAddNewProduct.resources
+D:\WinFormProj\Market Management System\obj\Debug\Market_Management_System.clsInvoice_UI.FormInvoiceUI.resources
+D:\WinFormProj\Market Management System\obj\Debug\Market_Management_System.MainMenue.UCFindInvoice.resources
+D:\WinFormProj\Market Management System\obj\Debug\Market_Management_System.clsPayment_UI.UCBillReceiptUI.resources
+D:\WinFormProj\Market Management System\obj\Debug\Market_Management_System.clsPayment_UI.UCPaymentUI.resources
